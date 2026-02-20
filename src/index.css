@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Electronic Library Management System - Design System */
+
+@layer base {
+  :root {
+    /* Deep navy + warm gold - academic, authoritative */
+    --background: 220 20% 97%;
+    --foreground: 220 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 10%;
+
+    /* Deep navy primary */
+    --primary: 220 65% 22%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Warm gold accent */
+    --accent: 42 90% 52%;
+    --accent-foreground: 220 65% 10%;
+
+    --secondary: 220 20% 94%;
+    --secondary-foreground: 220 30% 20%;
+
+    --muted: 220 15% 93%;
+    --muted-foreground: 220 15% 45%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 220 65% 22%;
+
+    --radius: 0.5rem;
+
+    /* Custom design tokens */
+    --navy: 220 65% 22%;
+    --navy-light: 220 55% 35%;
+    --gold: 42 90% 52%;
+    --gold-light: 42 90% 70%;
+    --emerald: 152 60% 35%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(220 65% 18%) 0%, hsl(220 55% 32%) 50%, hsl(42 90% 35%) 100%);
+    --gradient-card: linear-gradient(160deg, hsl(0 0% 100%) 0%, hsl(220 20% 97%) 100%);
+    --gradient-sidebar: linear-gradient(180deg, hsl(220 65% 18%) 0%, hsl(220 60% 24%) 100%);
+    
+    --shadow-sm: 0 1px 3px hsl(220 30% 10% / 0.08), 0 1px 2px hsl(220 30% 10% / 0.06);
+    --shadow-md: 0 4px 12px hsl(220 30% 10% / 0.10), 0 2px 4px hsl(220 30% 10% / 0.08);
+    --shadow-lg: 0 10px 30px hsl(220 30% 10% / 0.12), 0 4px 8px hsl(220 30% 10% / 0.08);
+    --shadow-gold: 0 4px 20px hsl(42 90% 52% / 0.25);
+
+    --sidebar-background: 220 65% 18%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 42 90% 52%;
+    --sidebar-primary-foreground: 220 65% 10%;
+    --sidebar-accent: 220 55% 28%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 220 55% 26%;
+    --sidebar-ring: 42 90% 52%;
+  }
+
+  .dark {
+    --background: 220 30% 8%;
+    --foreground: 220 10% 95%;
+    --card: 220 30% 11%;
+    --card-foreground: 220 10% 95%;
+    --popover: 220 30% 11%;
+    --popover-foreground: 220 10% 95%;
+    --primary: 42 90% 52%;
+    --primary-foreground: 220 65% 10%;
+    --secondary: 220 25% 18%;
+    --secondary-foreground: 220 10% 90%;
+    --muted: 220 25% 18%;
+    --muted-foreground: 220 15% 60%;
+    --accent: 220 55% 35%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 25% 20%;
+    --input: 220 25% 20%;
+    --ring: 42 90% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Georgia', 'Times New Roman', serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Georgia', serif;
+  }
+}
+
+@layer utilities {
+  .font-sans-ui {
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .gradient-sidebar {
+    background: var(--gradient-sidebar);
+  }
+  .shadow-gold {
+    box-shadow: var(--shadow-gold);
+  }
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+  .bg-navy {
+    background-color: hsl(var(--navy));
+  }
+  .bg-navy-light {
+    background-color: hsl(var(--navy-light));
+  }
+  .text-navy {
+    color: hsl(var(--navy));
+  }
+  .border-gold {
+    border-color: hsl(var(--gold));
+  }
+}
